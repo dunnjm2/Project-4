@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Items App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Items Dashboard</h1>
+
+  <form id="itemForm">
+    <input type="text" id="nameInput" placeholder="Enter item name" required />
+    <button type="submit">Add Item</button>
+  </form>
+
+  <p id="loading" style="display:none;">Loading...</p>
+  <p id="error" class="error"></p>
+
+  <div id="itemsContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
